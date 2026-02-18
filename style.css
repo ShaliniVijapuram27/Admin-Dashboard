@@ -1,0 +1,160 @@
+* {
+  box-sizing: border-box;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+body {
+  margin: 0;
+  background: linear-gradient(135deg, #f5f7fa, #c3cfe2); /* soft sky gradient */
+  color: #333;
+}
+
+.dashboard {
+  display: flex;
+  height: 100vh;
+}
+
+/* Sidebar */
+.sidebar {
+  width: 220px;
+  background: linear-gradient(180deg, #6a11cb, #2575fc); /* purple to blue gradient */
+  color: white;
+  padding: 20px;
+}
+
+.sidebar h2 {
+  text-align: center;
+  margin-bottom: 30px;
+  font-weight: bold;
+  letter-spacing: 1px;
+}
+
+.sidebar ul {
+  list-style: none;
+  padding: 0;
+}
+
+.sidebar li {
+  padding: 15px 10px;
+  cursor: pointer;
+  border-radius: 8px;
+  margin-bottom: 12px;
+  transition: all 0.3s ease;
+}
+
+.sidebar li.active, 
+.sidebar li:hover {
+  background: linear-gradient(90deg, #ff416c, #ff4b2b); /* pink-red gradient hover */
+  color: #fff;
+}
+
+/* Main Content */
+.main-content {
+  flex: 1;
+  padding: 25px;
+  overflow-y: auto;
+  background: #f0f4f7;
+}
+
+/* Tabs */
+.tab {
+  display: none;
+}
+
+.tab.active-tab {
+  display: block;
+}
+
+/* Cards */
+.cards {
+  display: flex;
+  gap: 25px;
+  margin-bottom: 35px;
+}
+
+.card {
+  flex: 1;
+  padding: 20px;
+  border-radius: 15px;
+  text-align: center;
+  color: white;
+  box-shadow: 0 6px 20px rgba(0,0,0,0.2);
+  background: linear-gradient(135deg, #f7971e, #ffd200); /* orange to yellow gradient */
+  transition: transform 0.3s ease;
+}
+
+.card:hover {
+  transform: translateY(-5px);
+}
+
+.card h3 {
+  margin-top: 0;
+}
+
+/* Tables */
+table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-bottom: 30px;
+  background: linear-gradient(180deg, #e0eafc, #cfdef3); /* subtle blue gradient */
+  border-radius: 12px;
+  overflow: hidden;
+}
+
+table th, table td {
+  padding: 14px;
+  text-align: left;
+  border-bottom: 1px solid #ccc;
+}
+
+table th {
+  background: linear-gradient(90deg, #11998e, #38ef7d); /* teal gradient */
+  color: white;
+  text-transform: uppercase;
+}
+
+/* Charts */
+.charts {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 30px;
+}
+
+canvas {
+  flex: 1;
+  max-width: 500px;
+  background: linear-gradient(135deg, #ff9a9e, #fecfef); /* pink gradient */
+  padding: 20px;
+  border-radius: 12px;
+}
+
+/* Settings Form */
+form {
+  background: linear-gradient(135deg, #43cea2, #185a9d); /* green to blue gradient */
+  padding: 20px;
+  border-radius: 12px;
+  color: white;
+}
+
+form input {
+  width: 100%;
+  padding: 10px;
+  margin-bottom: 15px;
+  border: none;
+  border-radius: 6px;
+}
+
+form button {
+  padding: 12px 25px;
+  background: linear-gradient(90deg, #ff512f, #dd2476); /* red-pink gradient */
+  color: white;
+  border: none;
+  cursor: pointer;
+  border-radius: 8px;
+  transition: all 0.3s ease;
+}
+
+form button:hover {
+  opacity: 0.9;
+  transform: scale(1.05);
+}
